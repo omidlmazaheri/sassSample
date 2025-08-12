@@ -1,0 +1,13 @@
+* {
+  direction: ltr;
+}
+
+p {
+  box-shadow: 5px 5px 10px #333;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+div {
+  border: 1px solid rgb(100, 100, 100);
+  font-size: 32px;
+}/*# sourceMappingURL=style.css.map */

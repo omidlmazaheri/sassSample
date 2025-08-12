@@ -1,0 +1,16 @@
+@import "vars" ;
+*{
+    direction: ltr;
+    // font-family: $font-family;
+    // background-color: $bg-color;
+}
+p{
+    box-shadow: 5px 5px 10px $bg-color;
+    color: $mutted;
+
+
+}
+div{
+    border: 1px solid $border-color;
+    font-size: $font-size * 2;
+}
